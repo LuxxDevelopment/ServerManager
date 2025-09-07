@@ -1,0 +1,1 @@
+{"id":"servermanager","name":"ServerManager","version":"1.0","description":"ServerManager Plugin für das Busbahnhof.fun Minecraft Netzwerk","url":"dynhop.io","authors":["Reeperk","Luxx"],"dependencies":[],"main":"io.dynhop.serverManager.ServerManager"}
